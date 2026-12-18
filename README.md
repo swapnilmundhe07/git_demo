@@ -1,2 +1,2 @@
 # git_demo
-Demo for git learning
+Demo for git learning.
